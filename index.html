@@ -10,6 +10,9 @@ student and aspiring web developer in Addis Ababa.">
 developer, HTML">
 <meta name="author" content="Ivana Yared">
   <title>Ivana Yared | Portfolio</title>
+  <link href="https://fonts.google.com/specimen/Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  
 </head>
 
 <body>
@@ -19,8 +22,8 @@ developer, HTML">
   <h1>Ivana Yared</h1>
    <img src="images/profile.jpg" alt="Portrait of Ivana Yared" title="Ivana Yared" width="200" height="200">
     
-  <p>Software Engineering student and aspiring web developer.</p>
-  <button type="button"  
+  <p class="tagline">Software Engineering student and aspiring web developer.</p>
+  <button type="button"  class="btn"
 onclick="document.getElementById('hireDialog').showModal()">Hire me</button> 
 <dialog id="hireDialog"> 
  <h2>Available for internships</h2> 
@@ -121,7 +124,7 @@ title="You Tube video:Computer Science Motivational Video"
 
 <section id="projects">
 <h2>Projects</h2>
-<article>
+<article class="card">
 <h3>Simple Calculator</h3>
     <img src="images/project-calculator.jpg" alt="Screenshot of the calculator showing 12 + 30 = 42" width="400" height="250">
     <p>A calculator that adds, subtracts, multiplies and divides.</p>
@@ -131,7 +134,7 @@ title="You Tube video:Computer Science Motivational Video"
     <img src="images/project-budget.jpg" alt="Screenshot of budget planner output" width="400" height="250">
     <p>A python program that makes sure we have enough budget to buy certain things.</p>
     </article>
-    <article>
+    <article class="card">
 <h3>My First Program</h3>
 <p>The first thing I wrote in python was<code>print("hello, world")</code>.
 Then later I started writing loops like while:<pre><code>i=0
@@ -288,8 +291,8 @@ while i< len(word):
  <input type="checkbox" id="copy" name="copy" value="yes">
  <label for="copy">Send a copy of this message to my email address</label>
  </fieldset>
- <button type="submit">Send Message</button>
- <button type="reset">Clear Form</button>
+ <button type="submit" class="btn">Send Message</button>
+ <button type="reset" class="btn btn-secondary" >Clear Form</button>
 </form>
     </section>
     </main>
