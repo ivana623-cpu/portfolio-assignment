@@ -29,6 +29,10 @@ body {
  font-size: 1rem;
  line-height: 1.6; 
 }
+h1, h2, h3{
+    line-height:1.2;
+    font-weight: 600;
+}
 h1 {
  color: #1f5fa8; /* hex */
  text-align: center;
@@ -57,4 +61,27 @@ blockquote {
 }
 code, pre {
  font-family: 'Courier New', monospace;
+}
+.tagline {
+ text-align: center;
+ font-size: 1.2rem;
+ color: #5a6b7d;
+ letter-spacing: 1px;
+}
+.btn {
+ background-color: #1f5fa8;
+ color: white;
+ font-family: inherit; /* buttons do not inherit fonts by default */
+ font-size: 1rem;
+ border: none;
+ cursor: pointer;
+}
+.btn-secondary {
+ background-color: #5a6b7d;
+}
+.card {
+ background-color: rgb(255, 255, 255);
+}
+#contact {
+ background-color: #acc7e9;
 }
